@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+
+    <!-- Internal data source (array) used by the ListView in the Schedule tab -->
+    <string-array name="schedule_items">
+        <item>Monday - 09:00 AM - Mobile Application Development</item>
+        <item>Monday - 11:00 AM - Database Systems</item>
+        <item>Tuesday - 10:00 AM - Operating Systems</item>
+        <item>Tuesday - 01:00 PM - Computer Networks</item>
+        <item>Wednesday - 09:00 AM - Mobile Application Development Lab</item>
+        <item>Thursday - 11:00 AM - Software Engineering</item>
+        <item>Thursday - 02:00 PM - Database Systems Lab</item>
+        <item>Friday - 10:00 AM - Islamic Studies</item>
+    </string-array>
+</resources>
